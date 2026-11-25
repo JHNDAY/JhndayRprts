@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Session Recording Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a stage manager's cue light — urgent, unmissable, then quiet.
+   IDEA: the red "ON AIR" lamp outside a studio door.
+   PICTURE: the blinking banner itself, huge, filling the first screen.
+   COLOUR and TYPE: signal red on white / near-black at night; Archivo Black for the cue, Inter for notes.
+   LAYOUT: one column — banner, control row, notes pad. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#1a1a1a,#f2f2f2);--muted:light-dark(#5c5c5c,#a8a8ad);--red:light-dark(#d10000,#ff3b3b);--line:light-dark(#d9d9d9,#34343a);--pad:light-dark(#fafafa,#1b1b1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.1;font-weight:600;color:var(--ink);margin:0 0 18px;text-align:center}
+.banner{border:4px solid var(--red);border-radius:12px;padding:clamp(12px,2.5vw,28px) 12px;text-align:center;background:color-mix(in srgb,var(--red) 7%,transparent)}
+.cue{font-family:"Archivo Black",Impact,sans-serif;color:var(--red);font-size:clamp(24px,4.5vw,60px);line-height:1.05;text-wrap:balance;margin:0;animation:blink 1.1s steps(1,end) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.cue{animation:pulse 2s ease-in-out infinite}@keyframes pulse{50%{opacity:.55}}}
+.banner[hidden]{display:none}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 6px;align-items:center}
+button{font:600 17px Inter,system-ui,sans-serif;min-height:48px;padding:0 22px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.primary{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.status{color:var(--muted);font-size:15px}
+h2{font-size:28px;line-height:1.1;margin:28px 0 10px}
+textarea{width:100%;min-height:340px;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--pad);border:2px solid var(--line);border-radius:12px;padding:16px;resize:vertical}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:10px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main class="band">
+  <h1>Zoom Session</h1>
+
+  <section class="banner" id="banner" aria-live="polite">
+    <p class="cue">Turn on the Recording</p>
+  </section>
+
+  <div class="controls">
+    <button class="primary" id="toggle" aria-controls="banner" aria-expanded="true">Hide reminder</button>
+    <span class="status" id="status">Reminder showing</span>
+  </div>
+
+  <h2>Notes</h2>
+  <label for="notes" class="status">Type your notes below. They stay in this browser until you clear them.</label>
+  <textarea id="notes" placeholder="Topics, names, follow-ups…"></textarea>
+  <div class="foot">
+    <span id="saved">Not saved yet</span>
+    <span>
+      <button id="copy">Copy notes</button>
+      <button id="clear">Clear notes</button>
+    </span>
+  </div>
+</main>
+<script>
+{
+  const banner=document.getElementById('banner'),toggle=document.getElementById('toggle'),status=document.getElementById('status');
+  const notes=document.getElementById('notes'),saved=document.getElementById('saved');
+  const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}};
+
+  const show=on=>{banner.hidden=!on;toggle.textContent=on?'Hide reminder':'Show reminder';toggle.setAttribute('aria-expanded',on);status.textContent=on?'Reminder showing':'Reminder hidden';};
+  toggle.addEventListener('click',()=>show(banner.hidden));
+
+  notes.value=store.get('cer-notes')||'';
+  if(notes.value)saved.textContent='Notes restored';
+  let t;
+  notes.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{saved.textContent=store.set('cer-notes',notes.value)?'Saved '+new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):'Could not save in this browser';},400);});
+
+  document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(notes.value);saved.textContent='Copied to clipboard';}catch(e){notes.select();saved.textContent='Selected — press Ctrl+C (or ⌘C) to copy';}});
+  const clearBtn=document.getElementById('clear');let armed=false;
+  clearBtn.addEventListener('click',()=>{if(!armed){armed=true;clearBtn.textContent='Click again to clear';setTimeout(()=>{armed=false;clearBtn.textContent='Clear notes';},3000);return;}notes.value='';store.set('cer-notes','');armed=false;clearBtn.textContent='Clear notes';saved.textContent='Notes cleared';});
+}
+</script>
+</body>
+</html>
