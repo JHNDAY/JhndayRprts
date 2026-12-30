@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An ablation report explained</title>
+<meta name="claude:search" content="A plain-English version of a heart ablation procedure report. The reader jumps between sections: results, what was done, medicines, numbers, questions for the doctor, warning signs and a searchable glossary. Navy, gold and cream newspaper look with a labeled heart drawing.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--cream:#fbf6e9;--paper:#fffdf6;--navy:#14284b;--ink:#1c2536;--gold:#c8982e;--pale:#f2e3b8;--line:#d8cba6;--red:#a3221c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:19px/1.6 "Source Sans 3",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;color:var(--navy);line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.5vw,52px);line-height:1.05}h2{font-size:clamp(28px,4vw,38px)}h3{font-size:23px}
+p{margin:0 0 1em;max-width:68ch}ul,ol{max-width:68ch}li{margin-bottom:.45em}a{color:#1d4a8f}
+section,header,footer{padding:clamp(30px,4.5vw,60px) max(5vw,16px)}
+section>*,header>*,footer>*{max-width:1100px;margin-inline:auto}
+section>p,section>ul,section>ol{max-width:1100px}section>p{padding-right:max(0px,calc(100% - 68ch))}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+summary{cursor:pointer;font-weight:600;color:#1d4a8f;padding:10px 0;min-height:44px}
+details p{font-size:17px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--paper);border-top:8px solid var(--navy)}
+.mast{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;border-bottom:3px double var(--navy);padding-bottom:10px;margin-bottom:26px;font-size:17px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.lead{font-size:21px}
+.hero svg{width:100%;height:auto;display:block}
+.hero text{font:600 21px "Source Sans 3",Arial,sans-serif;fill:var(--navy)}
+figure{margin:0}figcaption{font-size:16px;line-height:1.45}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header id="top">
+<div class="mast"><span>A heart ablation report in plain English</span><span>Names and dates removed</span></div>
+<div class="hero">
+<div>
+<h1>The ablation was successful, with no apparent complications</h1>
+<p class="lead">Your doctor treated the areas around the veins where atrial fibrillation (AF) often starts. Testing right afterward showed that <b>every treated vein was electrically sealed off</b> from the heart.</p>
+<p>That is the result they hoped for on the day. Whether AF stays away is something only the coming months can show.</p>
+<p><b>One line that is easy to misread:</b> “Systemic anticoagulation was discontinued” appears to mean the heparin drip used during the procedure, not your apixaban. Do not stop apixaban unless your doctor tells you to.</p>
+</div>
+<figure>
+<svg viewBox="0 0 600 520" role="img" aria-label="Simplified heart drawing. A thin tube travels up from the groin into the right upper chamber, crosses the wall into the left upper chamber, and treats three vein openings: the upper right vein, the lower right vein, and a shared left vein.">
+<g fill="none" stroke-linecap="round">
+<g stroke="#b9545a" stroke-width="44"><path d="M95 95Q220 100 325 190"/><path d="M75 172Q200 180 310 238"/><path d="M475 235L530 222"/></g>
+<g stroke="#b9545a" stroke-width="32"><path d="M525 220L575 180"/><path d="M525 225L578 262"/></g>
+<path d="M185 500V350" stroke="#5f7fae" stroke-width="56" stroke-linecap="butt"/>
+</g>
+<ellipse cx="190" cy="318" rx="105" ry="92" fill="#7f9cc6"/>
+<ellipse cx="392" cy="258" rx="112" ry="102" fill="#d47a7c"/>
+<path d="M286 292Q292 330 312 345L440 352Q420 440 330 470Q250 430 250 392Z" fill="#a84a50" opacity=".28"/>
+<path d="M185 505V370Q188 312 290 290Q360 275 396 252" fill="none" stroke="#14284b" stroke-width="7" stroke-linecap="round"/>
+<circle cx="290" cy="290" r="9" fill="#fffdf6" stroke="#14284b" stroke-width="4"/>
+<g fill="none" stroke="#f0bd3f" stroke-width="10"><ellipse cx="318" cy="186" rx="12" ry="27" transform="rotate(38 318 186)"/><ellipse cx="300" cy="234" rx="11" ry="25" transform="rotate(25 300 234)"/><ellipse cx="492" cy="231" rx="12" ry="29" transform="rotate(-12 492 231)"/></g>
+<text x="22" y="62">Upper right vein</text><text x="8" y="222">Lower right vein</text><text x="450" y="150">Shared left vein</text>
+<text x="118" y="335">Right</text><text x="118" y="355">atrium</text><text x="372" y="302">Left atrium</text>
+<text x="226" y="490">Tube comes up from the groin</text><text x="322" y="388">Crossing point</text><path d="M318 378L294 304" stroke="#14284b" stroke-width="2"/>
+</svg>
+<figcaption>Gold rings mark the treated vein openings. This is a simplified drawing, not your actual scan. Your right side is on the left, as if you were facing the reader.</figcaption>
+</figure>
+</div>
+</header>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);display:flex;overflow-x:auto;padding:0 max(3vw,8px)}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:15px 13px;border-bottom:4px solid transparent}
+nav a:hover,nav a.on{border-color:#f0bd3f}nav a:focus-visible{outline-offset:-4px}
+</style>
+<nav aria-label="Sections"><a href="#results">Results</a><a href="#done">What was done</a><a href="#help">Warning signs</a><a href="#recovery">Recovery</a><a href="#questions">Questions</a><a href="#numbers">Numbers</a><a href="#medicines">Medicines</a><a href="#glossary">Glossary</a></nav>
+
+<style>
+.finds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0 40px}
+.finds div{border-top:2px solid var(--navy);padding:16px 0 10px}.finds p{margin:0}
+</style>
+<section id="results">
+<h2>What the results mean</h2>
+<div class="finds">
+<div><h3>The veins were sealed off</h3><p>No stray electrical signals were found at the vein openings after treatment.</p></div>
+<div><h3>No fluid around the heart</h3><p>Ultrasound showed none before or after. This matters because fluid can signal bleeding around the heart.</p></div>
+<div><h3>Very little blood loss</h3><p>Under 20 cc, which is about four teaspoons.</p></div>
+<div><h3>Healthy signals on the back wall</h3><p>Electrical strength on the back wall of the left atrium was normal. Weak signals there can suggest scarring.</p></div>
+<div><h3>You arrived out of AF</h3><p>Your heartbeat was regular but slow, about 42 beats a minute. See <a href="#numbers">the numbers</a>.</p></div>
+<div><h3>Your left veins share one opening</h3><p>Many people have two separate left veins. A shared opening is a common natural variation, and it was treated as one.</p></div>
+</div>
+<h3 style="margin-top:28px">What this procedure did not treat</h3>
+<p>The report also notes <b>mitral valve prolapse</b> (both flaps of a heart valve bulge backward) with <b>moderate leakage</b>. This was already known. The ablation treated the heart rhythm, not the valve, so the valve still needs its usual follow-up.</p>
+</section>
+
+<style>
+.steps{list-style:none;padding:0;counter-reset:s;max-width:1100px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line);margin:0}
+.steps li::before{content:counter(s);font:700 24px/46px "Playfair Display",serif;width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;text-align:center}
+.steps p{margin:0}.steps h3{margin-bottom:.2em}
+</style>
+<section id="done" class="alt">
+<h2>What was done, step by step</h2>
+<p>The case is logged as starting at 10:40 AM and lasting 109 minutes.</p>
+<ol class="steps">
+<li><div><h3>You were put to sleep</h3><p>You had general anesthesia, with your heart tracing monitored throughout. You had stayed on your blood thinner, so the team skipped the throat ultrasound sometimes used to look for clots.</p></div></li>
+<li><div><h3>Thin tubes went into both groins</h3><p>Using ultrasound, the doctors entered a large vein on each side. There was no open surgery.</p></div></li>
+<li><div><h3>They crossed to the left side of the heart</h3><p>A fine wire made a tiny opening in the wall between the two upper chambers. Heparin was given to prevent clots.</p></div></li>
+<li><div><h3>They built a 3D map</h3><p>The map and an ultrasound probe inside the heart showed exactly where the veins open into the left atrium.</p></div></li>
+<li><div><h3>They treated the vein openings</h3><p>The doctors used <b>pulsed field ablation</b>: very short electrical pulses rather than heat or cold. The treated tissue forms a barrier that keeps stray signals from reaching the heart.</p></div></li>
+<li><div><h3>They tested, checked and closed</h3><p>The veins tested as sealed, the ultrasound was clear, the tubes came out, and closure devices sealed the groin veins.</p></div></li>
+</ol>
+<details><summary>Why use pulses instead of heat?</summary><p>Pulsed field ablation tends to limit damage to nearby tissue such as the esophagus (food pipe), according to Cleveland Clinic. That is why your team did not need to monitor the temperature of your esophagus.</p></details>
+<details><summary>Equipment used</summary><p>A 31 mm Farawave catheter mapped and treated the veins. An AccuNav ultrasound catheter gave pictures from inside the heart; the list describes it as reprocessed, meaning professionally cleaned and reused. The mapping system was EnSite NavX. Perclose (a stitch) and Vascade (a collagen plug) closed the vein openings. The report’s “Implants” section is blank.</p></details>
+</section>
+
+<style>
+#help{background:var(--red);color:#fff}#help h2,#help h3{color:#fff}#help a{color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:20px 48px}
+.two ul{padding-left:1.2em;margin:0}
+</style>
+<section id="help">
+<h2>Warning signs during recovery</h2>
+<p>Your report gives no home instructions. These are general patient guidelines from UW Health. <b>If your hospital’s discharge sheet differs, follow the sheet.</b></p>
+<div class="two">
+<div><h3>Call 911</h3><ul>
+<li>Face drooping, sudden weakness or numbness, confusion, or trouble speaking, seeing or walking</li>
+<li>Sudden severe headache</li>
+<li>Groin bleeding or sudden swelling that has not stopped after 10 minutes of firm, constant pressure. Keep pressing until help arrives.</li>
+<li>Trouble swallowing, or coughing up or vomiting blood</li>
+<li>An arm or leg that turns cold, blue, numb or badly swollen</li>
+<li>Severe chest pain, severe trouble breathing, or passing out</li></ul></div>
+<div><h3>Call your doctor promptly</h3><ul>
+<li>Any chest pain, new back pain, or more shortness of breath than usual</li>
+<li>Fever over 101.5°F. Mention the ablation, even weeks later.</li>
+<li>Redness, warmth, drainage or growing pain at the groin</li>
+<li>AF lasting more than 24 hours, or AF that makes you feel unwell</li>
+<li>Dizziness, near-fainting or an unusually slow pulse</li>
+<li>Trouble urinating, or blood in the urine</li>
+<li>Gaining more than 3 pounds overnight or over a few days</li></ul></div>
+</div>
+</section>
+
+<section id="recovery">
+<h2>What recovery usually looks like</h2>
+<p>This is general guidance, not from your report. Your own discharge instructions come first.</p>
+<div class="finds">
+<div><h3>First 24 hours</h3><p>No driving. Keep the groin sites clean and dry.</p></div>
+<div><h3>First week</h3><p>Lift nothing over 10 pounds and avoid strenuous activity. Groin soreness is common. No baths or pools until the sites heal.</p></div>
+<div><h3>Weeks 2 to 6</h3><p>Bruises can take 2 to 3 weeks to fade. A small groin lump, dime to quarter size, can take about 6 weeks.</p></div>
+<div><h3>First 3 months</h3><p>AF or fluttering can come and go while the heart heals. Doctors call this the “blanking period.” It does not necessarily mean the ablation failed.</p></div>
+</div>
+<p style="margin-top:20px"><b>Blood thinner:</b> guidelines call for taking it without missed doses for at least the first few months after ablation, and many people continue longer. Check before taking ibuprofen or similar pain relievers, because they raise bleeding risk.</p>
+</section>
+
+<style>
+.qs{padding-left:1.3em;max-width:1100px}.qs li{padding:6px 0;max-width:72ch}
+button{font:600 18px "Source Sans 3",Arial,sans-serif;min-height:48px;padding:10px 22px;border:0;border-radius:4px;background:var(--navy);color:#fff;cursor:pointer}
+</style>
+<section id="questions" class="alt">
+<h2>Questions to ask the doctor</h2>
+<p>These are points the report leaves open.</p>
+<ol class="qs" id="qlist">
+<li>Should I keep taking apixaban exactly as before, and for how long?</li>
+<li>Do I stay on amiodarone? If so, at what dose and until when?</li>
+<li>My heart rate was about 42 when I arrived. Is that expected on amiodarone, and what pulse is too slow at home?</li>
+<li>The test at the end showed “AV WBK 750 ms.” Does that matter for me, or is it from the medicine and anesthesia?</li>
+<li>When is my follow-up, and will I wear a heart monitor to check for AF?</li>
+<li>If AF returns in the first three months, what should I do and whom do I call?</li>
+<li>When should my mitral valve be checked again?</li>
+<li>When can I go back to full exercise and travel?</li>
+</ol>
+<button id="copy" type="button">Copy these questions</button> <span id="copied" role="status"></span>
+</section>
+
+<style>
+.num{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 28px;padding:18px 0;border-top:1px solid var(--line)}
+.num>b{font:700 34px/1.1 "Playfair Display",serif;color:var(--navy)}.num p{margin:0}
+@media(max-width:560px){.num{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="numbers">
+<h2>The numbers in plain English</h2>
+<div class="num"><b>42 a minute</b><p><b>Heart rate on arrival</b> (RR 1445 ms). This is slow; a usual resting rate is 60 to 100. Amiodarone often slows the heart. The report calls the rhythm “sinus/junctional,” meaning the beat came from the heart’s normal pacemaker or its backup just below.</p></div>
+<div class="num"><b>119 ms</b><p><b>QRS:</b> how long the signal takes to spread through the lower chambers. This is at the upper edge of normal, which is roughly up to 110 to 120.</p></div>
+<div class="num"><b>502 ms</b><p><b>QT:</b> how long the lower chambers take to fire and reset. It looks long, but it naturally stretches when the heart is slow. Adjusted for your rate with a standard formula, it is about 418, within the usual range. That adjustment is a calculation made for this page, not in the report.</p></div>
+<div class="num"><b>Not given</b><p><b>PR:</b> the travel time from upper to lower chambers. The report shows only a dash. This can happen when the beat comes from the backup pacemaker.</p></div>
+<div class="num"><b>750 ms</b><p><b>AV WBK:</b> doctors paced the heart faster until the gateway between upper and lower chambers began to skip beats. Yours did so at about 80 beats a minute, which is a fairly low rate. Amiodarone and anesthesia can both cause this. The report does not comment on it, so it is worth asking about.</p></div>
+<div class="num"><b>0 mGy</b><p><b>X-ray dose:</b> none recorded. The report describes guiding the tubes with ultrasound and 3D mapping.</p></div>
+</section>
+
+<style>
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--navy);border-bottom:2px solid var(--navy)}td:first-child{font-weight:700}
+@media(max-width:640px){thead{display:none}tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}td{display:block;border:0;padding:1px 0}td:first-child{font-size:20px;color:var(--navy)}}
+</style>
+<section id="medicines" class="alt">
+<h2>Medicines you were given that day</h2>
+<p>All of these were for the procedure itself. The report lists doses but not reasons, so the purposes below are the usual ones.</p>
+<table><thead><tr><th>Medicine</th><th>Usual purpose</th><th>Amount</th><th>Time</th></tr></thead><tbody id="meds"></tbody></table>
+<h3 style="margin-top:32px">Your regular medicines named in the report</h3>
+<p><b>Apixaban</b> (Eliquis) is a blood thinner that lowers the risk of stroke. <b>Amiodarone</b> helps keep the heart in a regular rhythm. The report does not say whether either should change.</p>
+</section>
+
+<style>
+#find{font:18px "Source Sans 3",Arial,sans-serif;width:100%;max-width:420px;min-height:50px;padding:10px 14px;border:2px solid var(--navy);border-radius:4px;background:#fff;color:var(--ink)}
+label{display:block;font-weight:600;margin-bottom:6px}
+dl{columns:2 320px;column-gap:48px}dl div{break-inside:avoid;padding:10px 0;border-bottom:1px solid var(--line)}dt{font-weight:700;color:var(--navy)}dd{margin:0}
+footer{background:var(--navy);color:#fff;font-size:17px}footer a{color:#f6d683}footer h2{color:#fff;font-size:26px}
+</style>
+<section id="glossary">
+<h2>Glossary of terms in the report</h2>
+<label for="find">Find a term</label><input id="find" type="search" placeholder="Try ICE or PVI" autocomplete="off">
+<dl id="terms"></dl><p id="none" hidden>No matching term. Try a shorter word.</p>
+</section>
+
+<footer>
+<h2>About this page</h2>
+<p>This is a plain-English explanation of one patient’s final procedure report. It is not medical advice or a diagnosis, and the original report is the official record. Names, dates, contact details and record numbers were left out for privacy. “You” means the patient in that report; do not apply these results or instructions to your own care.</p>
+<p>General information came from <a href="https://patient.uwhealth.org/healthfacts/8276">UW Health: AFib after ablation care</a>, <a href="https://my.clevelandclinic.org/health/procedures/pulsed-field-ablation">Cleveland Clinic: Pulsed field ablation</a> and <a href="https://guysandstthomas.nhs.uk/health-information/cardiac-ablation-irregular-heart-rhythm/after-having-cardiac-ablation">Guy’s and St Thomas’: After cardiac ablation</a>.</p>
+<p><a href="#top">Back to top</a></p>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const meds=[
+["Propofol","Puts you to sleep","130 mg in two doses","10:19 and 10:20 AM"],
+["Fentanyl","Strong pain relief","100 mcg","10:19 AM"],
+["Phenylephrine","Keeps blood pressure up under anesthesia","30, then 40 mcg a minute","10:19 to 11:46 AM"],
+["Rocuronium","Relaxes muscles so you stay still","150 mg in two doses","10:21 and 11:18 AM"],
+["Dexamethasone","Helps prevent nausea and swelling","4 mg","10:23 AM"],
+["Acetaminophen (Tylenol)","Pain relief","1,000 mg","10:30 AM"],
+["Ephedrine","Raises blood pressure","10 mg","10:37 AM"],
+["Heparin","Prevents clots during the procedure","17,000 units in three doses","11:08, 11:22 and 11:45 AM"],
+["Ondansetron (Zofran)","Prevents nausea","4 mg","12:17 PM"],
+["Haloperidol","In a small dose like this, often used to prevent nausea","1 mg","12:17 PM"],
+["Sugammadex","Reverses the muscle relaxant so you can wake up","200 mg","12:17 PM"],
+["Lidocaine with epinephrine","Numbs the groin sites","5 ml on each side","12:25 PM"]];
+$("meds").innerHTML=meds.map(m=>"<tr>"+m.map(c=>`<td>${c}</td>`).join("")+"</tr>").join("");
+const terms=[
+["Ablation","Deliberately treating small areas of heart tissue so they can no longer pass on faulty signals."],
+["ACT","A quick blood test showing how well heparin is preventing clots. The target was about 350 seconds."],
+["Antrum / ostium","The funnel-shaped opening where a vein joins the heart."],
+["Atrial fibrillation (AF)","A fast, irregular rhythm that starts in the upper chambers of the heart."],
+["Atrium","An upper chamber of the heart. LA is the left atrium."],
+["Bipolar voltage","The strength of the heart tissue’s electrical signal. Low readings can suggest scar."],
+["Coronary sinus (CS)","A vein on the back of the heart, a handy place to rest a monitoring wire."],
+["EBL","Estimated blood loss."],
+["Electrophysiology (EP)","The specialty that deals with the heart’s electrical system."],
+["Femoral vein (RFV, LFV)","The large vein in the right or left groin."],
+["Fossa ovalis","The thin spot in the wall between the upper chambers where doctors cross."],
+["Hemostasis","Bleeding has stopped."],
+["ICE","Intracardiac echo: ultrasound pictures taken from inside the heart."],
+["Left atrial appendage","A small pouch on the left atrium."],
+["MVP / mitral regurgitation","Mitral valve prolapse: valve flaps that bulge backward. Regurgitation means blood leaks back through the valve."],
+["Pericardial effusion","Fluid in the sac around the heart. You had none."],
+["Persistent AF","AF that lasts more than a week or needs treatment to stop."],
+["PFA","Pulsed field ablation: treatment with short electrical pulses instead of heat or cold."],
+["Pulmonary veins (PV)","Veins carrying blood from the lungs to the left atrium. RSPV and RIPV are the upper and lower right ones; LSPV is the upper left. “Common LPV” means the left veins share an opening."],
+["PVI","Pulmonary vein isolation: electrically sealing those veins off from the heart."],
+["Seldinger technique","The standard way to slide a tube into a blood vessel over a guide wire."],
+["Sheath","A hollow tube in the vein that other instruments pass through."],
+["Sinus rhythm","The heart’s normal rhythm."],
+["TEE","An ultrasound done from the throat, often to look for clots. You did not need one."],
+["Transseptal puncture","Making a tiny opening in the wall between the upper chambers to reach the left side."],
+["Wenckebach (WBK)","The point where the heart’s electrical gateway starts to skip beats when paced faster."]];
+const show=()=>{const q=$("find").value.trim().toLowerCase(),r=terms.filter(t=>t.join(" ").toLowerCase().includes(q));
+$("terms").innerHTML=r.map(t=>`<div><dt>${t[0]}</dt><dd>${t[1]}</dd></div>`).join("");$("none").hidden=r.length>0};
+$("find").addEventListener("input",show);show();
+$("copy").addEventListener("click",async()=>{const t=[...$("qlist").children].map((l,i)=>`${i+1}. ${l.textContent}`).join("\n");
+try{await navigator.clipboard.writeText(t);$("copied").textContent="Copied. Paste into an email or note."}catch{$("copied").textContent="Copying was blocked. Please select the text instead."}});
+const links=[...document.querySelectorAll("nav a")];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-25% 0px -65% 0px"});
+document.querySelectorAll("section").forEach(s=>spy.observe(s));
+}
+</script>
+</body>
+</html>
